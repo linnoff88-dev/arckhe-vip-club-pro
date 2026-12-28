@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="guia-formato" content="2.1">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vision 2027 — will you sleep or will you test?</title>
-<meta name="description" content="Are you ready for 2027? Nei Maldaner's letter about what changes for INEMA.VIP on Telegram, PRO, 40 billion tokens and the AL1 to AL7 ladder.">
+<meta name="description" content="Are you ready for 2027? Nei Maldaner's letter about what changes for ARCKHÉ AI.VIP on Telegram, PRO, 40 billion tokens and the AL1 to AL7 ladder.">
 <meta property="og:title" content="And you, in 2027, will you sleep or will you test?">
-<meta property="og:description" content="The letter, the numbers and your next step with AI. Free at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/vip-club-pro/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/vip-club-pro/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/vip-club-pro/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/vip-club-pro/guia/es/">
+<meta property="og:description" content="The letter, the numbers and your next step with AI. Free at arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-vip-club-pro/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-vip-club-pro/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-vip-club-pro/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-vip-club-pro/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -19,18 +20,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -41,7 +42,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -55,7 +56,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -68,11 +69,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -241,7 +242,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -319,7 +320,7 @@ h4,h5{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.2;letter-spac
 .p-tit:focus{outline:none}
 .resposta{font-size:clamp(1.15rem,1.9vw,1.35rem);line-height:1.5;max-width:36em;margin:16px 0 34px}
 .resposta b{color:var(--amb-t)}
-body.light .resposta b{background:linear-gradient(transparent 62%,#FACC15 62%)}
+body.light .resposta b{background:linear-gradient(transparent 62%,#6C67BD 62%)}
 .parte h4{font-size:clamp(1.15rem,2.1vw,1.4rem);font-weight:800}
 
 /* o desenho em que a pessoa mexe */
@@ -495,9 +496,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
   <span class="marca">
     <a class="logo" href="#top">🚀 Vision 2027</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-vip-club-pro" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections"><a href="#carta">The letter</a><a href="#quem">Where to start</a><a href="#passos">How to do it</a><a href="#jeitos">3 questions</a><a href="#quanto-custa">How much it costs</a><a href="#comecar">Start now</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
@@ -509,7 +508,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <span class="marcao"><span class="nm">Vision 2027</span> <span class="esp">a letter from Nei Maldaner</span></span><span class="vh">: </span>
 <span class="manchete"><span class="l">2027 will speed up.</span> <span class="l">Will you sleep?</span> <span class="l">Or will you test?</span></span>
 </h1>
-<p class="lead">In 2027, INEMA.PRO becomes the center of INEMA, and INEMA.VIP on Telegram keeps being updated. Here you'll find the full letter, how INEMA used AI, and the ladder to help you find your next step.</p>
+<p class="lead">In 2027, ARCKHÉ AI.PRO becomes the center of ARCKHÉ AI, and ARCKHÉ AI.VIP on Telegram keeps being updated. Here you'll find the full letter, how ARCKHÉ AI used AI, and the ladder to help you find your next step.</p>
 </div>
 <figure class="f2"><img alt="Vision 2027 banner: will you sleep or will you test?" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
 <div class="h-bot">
@@ -519,7 +518,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free to read, right on the web.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>40.7 billion AI tokens used by INEMA in 30 days.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>40.7 billion AI tokens used by ARCKHÉ AI in 30 days.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Seven steps, from manual work to a system that improves on its own.</span></li>
 </ul>
 </div>
@@ -530,11 +529,11 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 
 <section id="resumo"><div class="wrap"><div class="col">
 <p class="kicker">What this guide is for</p>
-<p class="frase" data-foco><strong>2027: phase 2 is over. If you want to be someone who stands out, you have to go from AL3 to AL5, and it&#x27;s all on INEMA.PRO. INEMA.CLUB is what&#x27;s happening now, or the starting point for anyone who wants to begin.</strong></p>
-<p class="frase"><strong>You want to know what changes at INEMA in 2027 and how to get ready.</strong> This free guide brings you three things:</p>
+<p class="frase" data-foco><strong>2027: phase 2 is over. If you want to be someone who stands out, you have to go from AL3 to AL5, and it&#x27;s all on ARCKHÉ AI.PRO. ARCKHÉ AI is what&#x27;s happening now, or the starting point for anyone who wants to begin.</strong></p>
+<p class="frase"><strong>You want to know what changes at ARCKHÉ AI in 2027 and how to get ready.</strong> This free guide brings you three things:</p>
 <ul class="tres-j">
 <li>the full letter from Nei Maldaner;</li>
-<li>the December number: how much AI INEMA used and what that would be worth through the API;</li>
+<li>the December number: how much AI ARCKHÉ AI used and what that would be worth through the API;</li>
 <li>the autonomy ladder, so you can choose your next step.</li>
 </ul>
 <p class="mut">You don't need to code to read it or to get started.</p>
@@ -548,8 +547,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <section id="carta"><div class="wrap"><div class="col">
 <p class="kicker">The letter</p>
 <h2>And you, are you ready for 2027?</h2>
-<p class="sub">In 2027, <strong>INEMA.VIP on Telegram stops being the center</strong>, but it keeps being updated for those who like the Telegram style.</p>
-<p>Today, all our content is already available on <a href="https://inema.pro" target="_blank" rel="noopener">INEMA.PRO</a>. Every day, we share everything we make on INEMA.CLUB, VIP, and PRO.</p>
+<p class="sub">In 2027, <strong>ARCKHÉ AI.VIP on Telegram stops being the center</strong>, but it keeps being updated for those who like the Telegram style.</p>
+<p>Today, all our content is already available on <a href="https://github.com/linnoff88-dev/arckhe-vip-club-pro.pro" target="_blank" rel="noopener">ARCKHÉ AI.PRO</a>. Every day, we share everything we make on ARCKHÉ AI, VIP, and PRO.</p>
 <p>PRO is where we can easily reach the content from anywhere. We can even use AI itself to find the solutions and projects we're looking for.</p>
 <p>Technology keeps making daily life easier. So I believe what really sets people apart is no longer the knowledge they've stored up. It's now <strong>the ability to ask, question, and experiment.</strong></p>
 <p>And that is inside each one of us.</p>
@@ -581,7 +580,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p>Opportunities are going to pop up incredibly fast. And when they do, you'd better be ready.</p>
 <p>Or at least well rested.</p>
 <p>I wish everyone great success in 2027. That's why we're still here, sharing our experiences, our mistakes, our wins, and our projects.</p>
-<p>🚀 <a href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><br>🚀 <a href="https://inema.pro" target="_blank" rel="noopener">INEMA.PRO</a><br>🚀 Our in-person immersion events.</p>
+<p>🚀 <a href="https://github.com/linnoff88-dev/arckhe-vip-club-pro" target="_blank" rel="noopener">ARCKHÉ AI</a><br>🚀 <a href="https://github.com/linnoff88-dev/arckhe-vip-club-pro.pro" target="_blank" rel="noopener">ARCKHÉ AI.PRO</a><br>🚀 Our in-person immersion events.</p>
 <p>We still have a lot to discover, build, and try out together.</p>
 <p><strong>So in 2027, are you going to sleep or are you going to test?</strong></p>
 <p><em>Nei Maldaner</em></p>
@@ -609,8 +608,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="passos">
 <article class="passo">
 <header><span class="n">1</span><h3>You go where the content is</h3></header>
-<div class="quem"><span class="tag">You</span><p>Open INEMA.PRO and INEMA.CLUB and save both addresses.</p></div>
-<p class="porque"><span>Why</span> The center of the content is now INEMA.PRO.</p>
+<div class="quem"><span class="tag">You</span><p>Open ARCKHÉ AI.PRO and ARCKHÉ AI and save both addresses.</p></div>
+<p class="porque"><span>Why</span> The center of the content is now ARCKHÉ AI.PRO.</p>
 <a class="ir" href="#parte-1">Do it now, in part 1</a></article>
 <article class="passo">
 <header><span class="n">2</span><h3>You find your level</h3></header>
@@ -622,7 +621,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="quem"><span class="tag prog">The AI</span><p>Does the task while you check each result.</p></div>
 <div class="quem"><span class="tag">You</span><p>Write down what worked and what you had to fix.</p></div>
 <p class="porque"><span>Why</span> Only give the AI more freedom after repeated good results.</p>
-<a class="ir" href="#parte-2">See how much INEMA tested, in part 2</a></article>
+<a class="ir" href="#parte-2">See how much ARCKHÉ AI tested, in part 2</a></article>
 </div>
 </div></section>
 
@@ -636,12 +635,12 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 
 <article class="parte" id="parte-1" aria-labelledby="p1h">
 <div class="p-topo"><div>
-<h3 class="p-tit" id="p1h">What happens to INEMA.VIP?</h3>
-<p class="resposta">The <b>Telegram VIP stops being the center but keeps being updated</b> for those who like the Telegram style. All the content goes to INEMA.PRO.</p>
+<h3 class="p-tit" id="p1h">What happens to ARCKHÉ AI.VIP?</h3>
+<p class="resposta">The <b>Telegram VIP stops being the center but keeps being updated</b> for those who like the Telegram style. All the content goes to ARCKHÉ AI.PRO.</p>
 </div><figure><img alt="Glass jar full of green beads" height="505" loading="lazy" src="../assets/parte-1.jpg" width="900"></figure></div>
 <div class="lab">
 <h4>Choose where to look and see what you find</h4>
-<div class="ops" data-grupo role="group" aria-label="Where to look"><button type="button" data-ver="a">INEMA.PRO</button><button type="button" data-ver="b">INEMA.CLUB</button></div>
+<div class="ops" data-grupo role="group" aria-label="Where to look"><button type="button" data-ver="a">ARCKHÉ AI.PRO</button><button type="button" data-ver="b">ARCKHÉ AI</button></div>
 <div aria-live="polite">
 <div class="cx" data-caso="a"><h5>The content, from anywhere</h5><p>PRO is where you can use your own AI to find solutions and projects.</p></div>
 <div class="cx" data-caso="b"><h5>What gets published each day</h5><p>CLUB is open and free, right on the internet.</p></div>
@@ -650,10 +649,10 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="faca-cab"><p class="kicker">How to do it</p>
 <h4 class="faca-t">Leave here knowing where to look</h4></div>
 <ol class="faz">
-<li><div><h5>You do</h5><p>Open <a href="https://inema.pro" target="_blank" rel="noopener">inema.pro</a> and search for a topic you care about.</p></div><div><h5>You see</h5><p>The portal with INEMA's content.</p></div><div><h5>If it goes wrong</h5><p>If you don't have access to PRO, start with <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>.</p></div></li>
+<li><div><h5>You do</h5><p>Open <a href="https://github.com/linnoff88-dev/arckhe-vip-club-pro.pro" target="_blank" rel="noopener">arckhe.pro</a> and search for a topic you care about.</p></div><div><h5>You see</h5><p>The portal with ARCKHÉ AI's content.</p></div><div><h5>If it goes wrong</h5><p>If you don't have access to PRO, start with <a href="https://github.com/linnoff88-dev/arckhe-vip-club-pro" target="_blank" rel="noopener">arckhe</a>.</p></div></li>
 </ol>
 <div class="quiz"><h4>Check that it's clear</h4>
-<p>Ana only follows INEMA through the Telegram VIP. What should she do before 2027 gets underway?</p>
+<p>Ana only follows ARCKHÉ AI through the Telegram VIP. What should she do before 2027 gets underway?</p>
 <div class="ops"><button type="button" data-q="VIP goes on, but the center is now PRO.">She waits, VIP will go on</button><button type="button" data-q="ok|Right. The content is already on PRO, so she can start getting used to it now.">She starts using PRO now</button><button type="button" data-q="The letter says the content is already on PRO.">She quits, it will all go</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Dig deeper</h4>
@@ -666,7 +665,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <article class="parte" id="parte-2" aria-labelledby="p2h">
 <div class="p-topo"><div>
 <h3 class="p-tit" id="p2h">What are 40 billion tokens?</h3>
-<p class="resposta">Tokens are the pieces of words that the AI reads and writes. From November 26 to December 25, INEMA used <b>40.7 billion</b>. In the API, billed by usage, that would be <b>US$29 thousand</b>. This is a comparison, not the bill: the usage is by subscription.</p>
+<p class="resposta">Tokens are the pieces of words that the AI reads and writes. From November 26 to December 25, ARCKHÉ AI used <b>40.7 billion</b>. In the API, billed by usage, that would be <b>US$29 thousand</b>. This is a comparison, not the bill: the usage is by subscription.</p>
 </div><figure><img alt="Boxes on a conveyor belt" height="505" loading="lazy" src="../assets/parte-2.jpg" width="900"></figure></div>
 <div class="lab">
 <h4>Pick a time window and see how much was used</h4>
@@ -679,14 +678,14 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="faca-cab"><p class="kicker">How to do it</p>
 <h4 class="faca-t">Measure your own usage</h4></div>
 <ol class="faz">
-<li><div><h5>You do</h5><p>Open the <a href="https://inematds.github.io/40bilhoes/guia/en/" target="_blank" rel="noopener">40 Bilhões guide</a> and copy the prompt from there.</p></div><div><h5>You see</h5><p>How much you used Claude Code and Codex on your computer.</p></div><div><h5>If it goes wrong</h5><p>If you only chat on the website, you don't have this record. In that case, for one week, write down which tasks you used the AI for and what was useful.</p></div></li>
+<li><div><h5>You do</h5><p>Open the <a href="https://linnoff88-dev.github.io/arckhe-vip-club-pro/guia/en/" target="_blank" rel="noopener">40 Bilhões guide</a> and copy the prompt from there.</p></div><div><h5>You see</h5><p>How much you used Claude Code and Codex on your computer.</p></div><div><h5>If it goes wrong</h5><p>If you only chat on the website, you don't have this record. In that case, for one week, write down which tasks you used the AI for and what was useful.</p></div></li>
 </ol>
 <div class="quiz"><h4>Check that it's clear</h4>
-<p>Beto read "US$29 thousand" and thought INEMA paid that. What would you tell Beto?</p>
-<div class="ops"><button type="button" data-q="The usage is by subscription, not through the API.">It's the bill INEMA paid</button><button type="button" data-q="It's not a tally of savings; it's a list price comparison.">It's the money INEMA made</button><button type="button" data-q="ok|Right. The usage is by subscription; the amount shows what it would cost through the API.">It's the API price, not what was paid</button></div>
+<p>Beto read "US$29 thousand" and thought ARCKHÉ AI paid that. What would you tell Beto?</p>
+<div class="ops"><button type="button" data-q="The usage is by subscription, not through the API.">It's the bill ARCKHÉ AI paid</button><button type="button" data-q="It's not a tally of savings; it's a list price comparison.">It's the money ARCKHÉ AI made</button><button type="button" data-q="ok|Right. The usage is by subscription; the amount shows what it would cost through the API.">It's the API price, not what was paid</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Digging deeper</h4>
-<details><summary>Why so many tokens?</summary><p>94% are cache reads, the memory of what had already been sent, and that's the cheapest part. The <a href="https://github.com/inematds/40bilhoes/blob/main/METODO.md" target="_blank" rel="noopener">measurement method</a> is open to everyone.</p></details>
+<details><summary>Why so many tokens?</summary><p>94% are cache reads, the memory of what had already been sent, and that's the cheapest part. The <a href="https://github.com/linnoff88-dev/arckhe-40bilhoes/blob/main/METODO.md" target="_blank" rel="noopener">measurement method</a> is open to everyone.</p></details>
 </div>
 <p class="analogia"><b>Like in everyday life:</b> it's like saying how much a taxi would have cost for the trips you made with a monthly pass.</p>
 <p class="guarde"><span>Remember this</span> The number shows how much was tried out, not how much was paid.</p>
@@ -716,7 +715,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="ops"><button type="button" data-q="ok|Right. The letter asks for ten days of good results, stability, and control before you assess it.">Not yet, keep watching it</button><button type="button" data-q="Two days isn't enough: the letter says ten, with stability and control.">Yes, it got it right twice</button><button type="button" data-q="It can, after ten good days and with control in place.">No, systems never run solo</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Go deeper</h4>
-<details><summary>Where is the content for each step?</summary><p>AL1 through AL5 are in the <a href="https://inematds.github.io/niveis-autonomia/guia/" target="_blank" rel="noopener">Autonomy levels</a> guide; AL6 is in <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">AL6 control</a>. AL7 is one of the next levels in development. The guides open in Portuguese.</p></details>
+<details><summary>Where is the content for each step?</summary><p>AL1 through AL5 are in the <a href="https://linnoff88-dev.github.io/arckhe-vip-club-pro/guia/" target="_blank" rel="noopener">Autonomy levels</a> guide; AL6 is in <a href="https://linnoff88-dev.github.io/arckhe-vip-club-pro/guia/" target="_blank" rel="noopener">AL6 control</a>. AL7 is one of the next levels in development. The guides open in Portuguese.</p></details>
 </div>
 <p class="analogia"><b>Like in everyday life:</b> training someone new at work: first they get answers, then you do it together, and only then they do it alone.</p>
 <p class="guarde"><span>Remember this</span> Move up one step per task, after you see that it worked.</p>
@@ -762,7 +761,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <section id="quanto-custa"><div class="wrap">
 <p class="kicker">How much it costs</p>
 <h2>What's free and what you need to have</h2>
-<p class="sub">Reading this page and what's on INEMA.CLUB is free. PRO access and the in-person immersion events have their own terms, which the letter doesn't give: check <a href="https://inema.pro" target="_blank" rel="noopener">inema.pro</a>. For the ready-made prompt, you use whatever AI you already have, within your plan's limit.</p>
+<p class="sub">Reading this page and what's on ARCKHÉ AI is free. PRO access and the in-person immersion events have their own terms, which the letter doesn't give: check <a href="https://github.com/linnoff88-dev/arckhe-vip-club-pro.pro" target="_blank" rel="noopener">arckhe.pro</a>. For the ready-made prompt, you use whatever AI you already have, within your plan's limit.</p>
 </div></section>
 
 
@@ -805,8 +804,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Just want to read?</h3><p class="mut">The whole <a href="#carta">letter</a> is on this page.</p></div>
-<div class="bloco"><h3>Where to download?</h3><p class="mut">There's nothing to install. The repository is <a href="https://github.com/inematds/vip-club-pro" target="_blank" rel="noopener">github.com/inematds/vip-club-pro</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/inematds/vip-club-pro/blob/main/README.en.md" target="_blank" rel="noopener">README</a> explains how the page is made.</p></div>
+<div class="bloco"><h3>Where to download?</h3><p class="mut">There's nothing to install. The repository is <a href="https://github.com/linnoff88-dev/arckhe-vip-club-pro" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-vip-club-pro</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/linnoff88-dev/arckhe-vip-club-pro/blob/main/README.en.md" target="_blank" rel="noopener">README</a> explains how the page is made.</p></div>
 </div>
 </div></div></section>
 
@@ -819,7 +818,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 
 
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
-<style>.gv{--gv-a:var(--amb,var(--fill,#FACC15));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Understand the project<span class="gv-n">1</span><span class="gv-o">(in Portuguese)</span></h3><div class="gv-ex gv-1"><div class="gv-c"><button type="button" class="gv-v" data-id="ZL-HVu2rRIs" aria-label="Watch: 2027: você vai dormir ou vai testar? A escada de autonomia da IA"><img src="https://i.ytimg.com/vi/ZL-HVu2rRIs/hqdefault.jpg" alt="" loading="lazy"><span class="gv-p"></span></button><p class="gv-t">2027: você vai dormir ou vai testar? A escada de autonomia da IA</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
+<style>.gv{--gv-a:var(--amb,var(--fill,#6C67BD));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Understand the project<span class="gv-n">1</span><span class="gv-o">(in Portuguese)</span></h3><div class="gv-ex gv-1"><div class="gv-c"><button type="button" class="gv-v" data-id="ZL-HVu2rRIs" aria-label="Watch: 2027: você vai dormir ou vai testar? A escada de autonomia da IA"><img src="https://i.ytimg.com/vi/ZL-HVu2rRIs/hqdefault.jpg" alt="" loading="lazy"><span class="gv-p"></span></button><p class="gv-t">2027: você vai dormir ou vai testar? A escada de autonomia da IA</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
 <!-- VIDEOS:FIM -->
 </div></section>
 
@@ -834,7 +833,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="numero"><b>6,045</b><span>commits, the records of changes, in the same period.</span></div>
 <div class="numero"><b>225</b><span>new public projects in the same period.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">Source: <a href="https://github.com/inematds/40bilhoes/blob/main/METODO.md" target="_blank" rel="noopener">measurement method for 40 Billion</a>, measured on December 26, 2026.</p>
+<p class="sub" style="font-size:.93rem">Source: <a href="https://github.com/linnoff88-dev/arckhe-40bilhoes/blob/main/METODO.md" target="_blank" rel="noopener">measurement method for 40 Billion</a>, measured on December 26, 2026.</p>
 </div></section>
 
 
@@ -844,9 +843,9 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h2>Questions before you start</h2>
 <div class="faq">
 <details><summary>Do I need to know how to code?</summary><p>Not for the first two steps. At AL3, you move to the terminal, with AI helping you.</p></details>
-<details><summary>Will INEMA.CLUB continue?</summary><p>Yes. The letter mentions CLUB and PRO for 2027. What is ending is the VIP on Telegram.</p></details>
-<details><summary>Do I need to spend as much as INEMA?</summary><p>No. The number shows a lab in heavy use, not a requirement.</p></details>
-<details><summary>What are the in-person immersions?</summary><p>INEMA's live, in-person events. The letter mentions them without a date.</p></details>
+<details><summary>Will ARCKHÉ AI continue?</summary><p>Yes. The letter mentions CLUB and PRO for 2027. What is ending is the VIP on Telegram.</p></details>
+<details><summary>Do I need to spend as much as ARCKHÉ AI?</summary><p>No. The number shows a lab in heavy use, not a requirement.</p></details>
+<details><summary>What are the in-person immersions?</summary><p>ARCKHÉ AI's live, in-person events. The letter mentions them without a date.</p></details>
 </div>
 </div></div></section>
 
@@ -854,18 +853,18 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 
 <section class="fecho"><div class="wrap">
 <h2>And you, in 2027, will you sleep or will you test?</h2>
-<p>Start with what's free at inema.club, right on the web.</p>
+<p>Start with what's free at arckhe, right on the web.</p>
 <div class="cta"><a class="btn" href="#comecar">Find my level</a></div>
-<p class="tresv"><a href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a> · <a href="https://inema.pro" target="_blank" rel="noopener">INEMA.PRO</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-vip-club-pro" target="_blank" rel="noopener">ARCKHÉ AI</a> · <a href="https://github.com/linnoff88-dev/arckhe-vip-club-pro.pro" target="_blank" rel="noopener">ARCKHÉ AI.PRO</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Vision 2027 · INEMA.CLUB</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/vip-club-pro" target="_blank" rel="noopener">GitHub</a>
+    <span>Vision 2027 · ARCKHÉ AI</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-vip-club-pro" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-vip-club-pro" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>
